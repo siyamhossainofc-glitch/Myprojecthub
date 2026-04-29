@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function greet(Name) {
+
+        //     return `Assalamualaikum ${Name}`
+
+        // }
+        // console.log(greet("labib"));
+
+        // document.write(`<p> Assalamualaikum ${"labib"} !</p>`);
+
+
+
+        // function calculator(a , op ,b) {
+        //     if (op == "+") {
+        //         return a+b;
+
+
+                
+        //     }else if (op == "-") {
+        //         return a-b;
+                
+        //     }else if (op == "*") {
+        //         return a * b;
+                
+        //     }else if (op == "/") {
+        //         return a / b
+                
+        //     }
+            
+        // }
+        // console.log(calculator(200, "*", 100));
+        
+
+        // function pen(prize, quantity) {
+        //     return prize * quantity
+
+            
+        // }
+        // console.log(`total price` +" "+ pen (100,20) + `TK`);
+
+
+        // const abc = function (name) {
+        //     return name;
+            
+        // }
+
+        // const fullname = (firstname, lastname)=>{
+        //     return firstname  + " " + lastname;
+        // }
+        // console.log(fullname("Hamid", "Hasan"));
+        // console.log(abc("Rashed"));
+
+        // const fullname =() => "Hello Worldd";
+        // console.log(fullname());
+        
+
+        // call back function
+        // function hello(name, callback) {
+        //     return `hello ${name} ${callback}`
+            
+        // }
+        // function goto() {
+        //     return "go to your room"
+            
+        // }
+        // console.log(hello("hasan", goto()));
+
+        // function hello2(name, callback) {
+        //     return `hello ${name} ${callback()}`
+            
+        // }
+
+        // let output = hello2("Masud", ()=>{return "valo hoye jao"})
+        // console.log(output);
+        
+        function start() {
+            setTimeout(() =>{
+                let date= new Date();
+                console.log( date.toLocaleTimeString())
+                start()
+                
+            }, 1000);
+
+            
+        }
+        start()
+        let time =5;
+        function cdf(name) {
+            document.write(`${name}`);
+            time--;
+            if (time==0) {
+                return
+                
+            }
+            cdf("Masud Hasan")
+            
+        }
+        cdf("Masud Hasan");
+        
+
+        
+        
+
+    </script>
+</body>
+</html>

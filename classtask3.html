@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <label for="first">Enter your first number</label>
+  <br><br>
+  <input type="text" name="first" id="first">
+  <br><br>
+  <label for="second">Enter your second number</label>
+  <br><br>
+  <input type="text" name="second" id="second">
+  <br><br>
+  <label for="Third">Enter your 3rd number</label>
+  <br><br>
+  <input type="text" name="Third" id="Third">
+  <br><br>
+  <button id="btn">submit</button>
+
+  <h4 id="output_id"></h4>
+
+    <script>
+         
+
+
+
+        // let a= 0;
+        // let b= 20;
+        // let c= 40;
+
+        // if (a > b) {
+        //     console.log("a is greater than b");           
+            
+        // }else{
+        //     console.log("b is greater than a");
+            
+        // }
+
+        // if (a > b) {
+        //     if (a > c) {
+        //         console.log("a is the biggest number");                
+                
+                
+        //     }else {
+        //         console.log("c is the biggest number");
+                
+        //     }
+            
+        // }else if (b > a) {
+        //     if (b > c) {
+        //         console.log("b is the biggest number");
+                
+                
+        //     } else {
+        //         console.log("c is the biggest number");
+                
+        //     }
+            
+        // }
+
+        // if (a > b && a > c) {
+        //     console.log("Ä is biggest number");
+                        
+            
+        // }else if (b > a && b > c) {
+        //     console.log("b is the biggest number");
+            
+            
+        // }else{
+        //     console.log("c is the biggest number");
+            
+        // }
+        // let a= Number(prompt("enter the 1st number"));
+        //  let b= Number(prompt("enter the 2nd number"));
+        //  let c= Number(prompt("enter the 3rd number"))
+
+        document.getElementById("btn").onclick = function (){
+        let a = Number(document.getElementById("first").value)
+        let b = Number(document.getElementById("second").value)
+        let c = Number(document.getElementById("Third").value)
+        let output = document.getElementById("output_id");
+
+                    
+        if (a > b && a > c) {
+            output.innerText=(`${a} is the biggest among ${a}, ${b}, ${c}`);
+
+            
+            
+        }else if (b > a && b > c) {
+            output.innerText=(`${b} is the biggest among ${a}, ${b}, ${c}`);
+            
+            
+        }else {
+            output.innerText=(`${c} is the biggest among ${a}, ${b}, ${c}`);
+            
+        }
+        }
+    </script>
+</body>
+</html>

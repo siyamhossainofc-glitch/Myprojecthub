@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="result">Enter Your Number</label>
+    <br>
+    <input type="text" name="result" id="result">
+    <br>
+    <button id="btn">Submit</button> <br>
+    <h1 id="output_id"></h1>
+    <script>
+
+        document.getElementById("btn").onclick = function (){
+            let result = Number(document.getElementById("result").value);
+            let output= document.getElementById("output_id");
+            if (result >=80 && result <101) {
+                output.style.color=`green`
+                output.innerText= A+
+                
+            }else if (result >=70) {
+            output.style.color=`yellow`
+            output.innerText=`A`
+                
+            }else if (result >=60) {
+            output.style.color=`blue`
+            output.innerText= `A-`
+                
+            }else {
+                output.style.color=`red`
+                output.innerText=`fail`
+
+                }
+        }
+
+
+
+
+
+
+        // let name="Khalid hasan";
+        // let brother="Masud Hasan";
+
+        // if(name =="Hasan") {
+        //     console.log("open the gate");
+            
+                        
+        // }
+
+        // if(name =="Khalid hasan") {
+        //     console.log(`open the gate for ${name}`);
+
+        // }else{
+        //     console.log(`dont open the gate`);
+
+        // }
+
+        // if(name =="Masud hasan") {
+        //     console.log(`open the gate for ${name}`);
+
+            
+        // }else if(brother == "Masud Hasan"){
+        //     console.log(`open the gate for ${brother}`);
+
+            
+
+        // }else{
+        //     console.log("dont open the gate" );
+            
+        // }
+
+        // let result= Number(prompt("Give me the number"));
+        // if(result >= 50){
+        //     alert("pass")
+
+        // }else{
+        //     alert("fail")
+        // } 
+
+
+       
+        
+        // let result= 100;
+
+        // if (result >=80) {
+        //     console.log("A+")           
+        // }else if (result >=70){
+        //     console.log("A");
+            
+        // }else if (result >=60) {
+        //     console.log("A-");
+            
+            
+        // }else{
+        //     console.log("Fail");
+            
+        // }
+        
+
+    </script>
+    
+</body>
+</html>

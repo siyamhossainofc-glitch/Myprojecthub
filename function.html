@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a=10;
+        let b=20;
+        let c=30;
+        let d=40;
+
+        // 1.Function Declaration 
+
+        function fullname(firstname, lastname) {
+
+            document.write(`<h1>hello ${firstname} ${lastname} !</h1>`);
+            
+        }
+
+        fullname("Masud","Milon");
+        fullname("Kabila", "Vetki");
+
+        function add(a,b) {
+            console.log("before return ");
+            return a+b
+            console.log("after return");
+            
+            
+            
+        }
+        function sub(a,b) {
+            return a-b;
+            
+        }
+
+        console.log(add(200,50),sub(200,50));
+        
+
+    </script>
+</body>
+</html>
